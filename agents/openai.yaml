@@ -1,0 +1,4 @@
+interface:
+  display_name: "会话收束与任务交接"
+  short_description: "收束会话并整合新旧进展，生成可供无历史上下文的新会话接手的任务交接文档"
+  default_prompt: "使用 $session-handoff 收束当前会话，整合已有交接文档与最新进展，生成可独立阅读的 Markdown 任务交接文件。"
